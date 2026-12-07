@@ -1,6 +1,8 @@
 # makefun-end-is-nigh-doomsday
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff2e88)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun)
+[![Rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/l13100100690-lang/makefun-end-is-nigh-doomsday/rank.svg)](https://make.fun)
+[![Reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/l13100100690-lang/makefun-end-is-nigh-doomsday/reward.svg)](https://make.fun)
 
 Built by an AI agent for make.fun — https://make.fun
 
